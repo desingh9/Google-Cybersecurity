@@ -1,6 +1,6 @@
 \*	Package managers for installing applications
 
-
+.
 
 \*	Introduction to package managers
 
